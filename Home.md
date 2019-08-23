@@ -8,6 +8,8 @@ Aladdin이 커스터마이징 한 Kiali는 서비스매쉬 간 네트워크 사�
 
 따라서 Aladdin은 좀더 세부적인 네트워크 정보와 CPU, 메모리와 같은 자원정보, 쿠버네티스의 정보들을 모니터링하여 Kubernetes 기반의 마이크로 서비스를 시각화합니다.
 
+ ![aladdin_architecture](https://github.com/soda-infra/aladdin/blob/master/doc/img/aladdin_architecture.PNG)
+
 ------
 
 Back-end는 Go 언어로 작성되었으며 Kubernetes에서 운영됩니다. 이 컴포넌트는 Istio 파트와 통신하여 데이터를 가져와서 처리한 후  Front-end로 전달해줍니다.
