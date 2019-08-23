@@ -1,0 +1,4 @@
+[Spec 요구사항](https://github.com/soda-infra/aladdin/wiki/01.-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95#spec-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
+[방화벽 설정](https://github.com/soda-infra/aladdin/wiki/01.-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95#%EB%B0%A9%ED%99%94%EB%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
+[apt 업데이트](https://github.com/soda-infra/aladdin/wiki/01.-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95#apt-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
+[Vscode Remote 개발](https://github.com/soda-infra/aladdin/wiki/01.-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95#vscode%EC%97%90%EC%84%9C-ssh%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-remote-%EA%B0%9C%EB%B0%9C%ED%95%98%EA%B8%B0)
